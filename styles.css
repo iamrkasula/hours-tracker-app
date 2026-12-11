@@ -26,6 +26,7 @@ nav a { margin-left:18px; text-decoration:none; font-weight:600 }
 .doc { background:var(--card); border-radius:16px; padding:24px 28px; margin:8px 0 32px }
 .doc h1 { margin-top:0; font-size:34px; line-height:1.15 }
 .doc h2 { font-size:21px; margin:28px 0 8px }
+.doc h3 { font-size:17px; margin:22px 0 4px }
 .doc .updated { color:var(--soft); margin-top:-8px }
 .doc li { margin:6px 0 }
 footer { border-top:1px solid var(--rule); padding:20px 0 40px; color:var(--soft); font-size:14px }
